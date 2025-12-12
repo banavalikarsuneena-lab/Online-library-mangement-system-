@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Online Library Management - Login</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+         
+            background: linear-gradient(135deg, #4a90e2, #003d79);
+        }
+
+        .login-container {
+            width: 350px;
+            margin: 100px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .login-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .input-box {
+            margin-bottom: 15px;
+        }
+
+        .input-box label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .input-box input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #bbb;
+            border-radius: 5px;
+        }
+
+        .btn-login {
+            width: 100%;
+            padding: 10px;
+            background: #2b7de9;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .btn-login:hover {
+            background: #1b5bb8;
+        }
+
+        .footer-text {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .footer-text a {
+            color: #2b7de9;
+            text-decoration: none;
+        }
+         nav {
+            background: #0057aa;
+            padding: 10px;
+            text-align: center;
+           }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 18px;
+            display: inline-block;
+            font-size: 18px;
+            }
+
+        nav a:hover {
+            background: #003d79;
+            border-radius: 6px;
+           }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="shome.html">Home</a>
+        <a href="ll.html">Login</a>
+        <a href="sregister.html">Register</a>
+        <a href="sbookss.html">Books</a>
+        <a href="ssreturn.html">Issue / Return</a>
+    </nav>
+    <div class="login-container">
+        <h2>Library Login</h2>
+
+        <form action="#" method="POST">
+            <div class="input-box">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required placeholder="Enter your username">
+            </div>
+
+            <div class="input-box">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required placeholder="Enter your password">
+            </div>
+
+            <button class="btn-login" type="submit">Login</button>
+
+            <div class="footer-text">
+                <p>Don't have an account? <a href="#">Register</a></p>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>

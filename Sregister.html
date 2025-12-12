@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+    <title>Library Registration</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #5b86e5, #003d79);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .register-container {
+            width: 420px;
+            background: #fff;
+            margin: 50px auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0px 0px 20px rgba(0,0,0,0.3);
+        }
+
+        .register-container h2 {
+            text-align: center;
+            color: #003d79;
+            margin-bottom: 20px;
+        }
+
+        .input-group {
+            margin-bottom: 16px;
+        }
+
+        .input-group label {
+            font-size: 14px;
+            color: #333;
+        }
+
+        .input-group input, 
+        .input-group select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 8px;
+            border: 1px solid #aaa;
+            outline: none;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 12px;
+            background: #003d79;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #0057aa;
+        }
+
+        .link {
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        .link a {
+            color: #003d79;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .link a:hover {
+            text-decoration: underline;
+        }
+     nav {
+            background: #0057aa;
+            padding: 10px;
+            text-align: center;
+           }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 18px;
+            display: inline-block;
+            font-size: 18px;
+            }
+
+        nav a:hover {
+            background: #003d79;
+            border-radius: 6px;
+           }
+    </style>
+
+</head>
+<body>
+     <nav>
+        <a href="shome.html">Home</a>
+        <a href="ll.html">Login</a>
+        <a href="sregister.html">Register</a>
+        <a href="sbookss.html">Books</a>
+        <a href="ssreturn.html">Issue / Return</a>
+    </nav>
+    <div class="register-container">
+        <h2>Create Account</h2>
+
+        <form>
+
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label>Username</label>
+                <input type="text" placeholder="Choose a username" required>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" placeholder="Create a password" required>
+            </div>
+
+            <div class="input-group">
+                <label>Confirm Password</label>
+                <input type="password" placeholder="Re-enter password" required>
+            </div>
+
+            <div class="input-group">
+                <label>User Type</label>
+                <select required>
+                    <option value="">Select</option>
+                    <option>Student</option>
+                    <option>Teacher</option>
+                    <option> workers</option>
+                </select required>
+            </div>
+           <div class="link">
+                <p> Already have an account? <a href="#">Login here </p>
+           </div>
+          <button class="btn">Submit</button>
+   </div>
+        
+    </form>
+ </body>
+ </html>
